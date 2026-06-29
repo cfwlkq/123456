@@ -1,0 +1,6 @@
+names:
+- pla
+nc: 1
+path: D:\YOLO\yolo_dataset
+train: images/train
+val: images/val
